@@ -16,6 +16,11 @@
       link += (key.charAt(ltr))
     }
   }
-$('.email-icon').html('<a href="mailto:'+link+'"><i class="fa fa-envelope"></i></a>');
-$('.email').html('<a href="mailto:'+link+'">email</a>');
+  document.querySelectorAll('.js-email').forEach(function (el) { el.href = 'mailto:' + link })
+  document.querySelectorAll('.email-link').forEach(function (el) {
+    var a = document.createElement('a')
+    a.href = 'mailto:' + link
+    a.textContent = 'email'
+    el.replaceWith(a)
+  })
 }

@@ -1,154 +1,175 @@
 <!DOCTYPE html>
-<html lang='en'>
+<html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anastasia Stowers · Senior Software Engineer</title>
+  <meta name="description" content="Anastasia Stowers is a senior Ruby on Rails engineer in San Antonio, Texas with a strong front-end background.">
+  <meta name="author" content="Anastasia Stowers">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    // Apply the saved (or system) theme before first paint to avoid a flash
+    (function () {
+      var t
+      try { t = localStorage.getItem('theme') } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+      document.documentElement.setAttribute('data-theme', t)
+      // Sections fade in on scroll; set this before first paint so they don't flash
+      if ('IntersectionObserver' in window) document.documentElement.classList.add('js')
+    })()
+  </script>
 
-  <!-- Basic Page Needs
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-  <meta charset='utf-8'>
-  <title>Anastasia Stowers ◇ Web developer from San Antonio, Texas</title>
-  <meta name='description' content='A web developer with deep front-end experience. Based in San Antonio, Texas and always looking for a new challenge.'>
-  <meta name='author' content='Anastasia Stowers'>
+  <meta property="og:title" content="Anastasia Stowers · Senior Software Engineer">
+  <meta property="og:description" content="Senior Ruby on Rails engineer with a strong front-end background, based in San Antonio, Texas.">
+  <meta property="og:image" content="https://anastasia.stowers.info/images/anastasia.jpg">
+  <meta property="og:url" content="https://anastasia.stowers.info/">
 
-  <!-- Mobile Specific Metas
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
 
-  <!-- FONT
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-  <link href='//fonts.googleapis.com/css?family=Raleway:800,400,300,600' rel='stylesheet' type='text/css'>
-
-  <!-- CSS
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-  <link rel='stylesheet' href='css/normalize.css'>
-  <link rel='stylesheet' href='css/skeleton.css'>
-  <link rel='stylesheet' href='font-awesome/css/font-awesome.min.css'>
-  <link rel='stylesheet' href='css/styles.css'>
-
-  <!-- Favicon
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-  <link rel='apple-touch-icon' sizes='57x57' href='images/favicons/apple-touch-icon-57x57.png'>
-  <link rel='apple-touch-icon' sizes='60x60' href='images/favicons/apple-touch-icon-60x60.png'>
-  <link rel='apple-touch-icon' sizes='72x72' href='images/favicons/apple-touch-icon-72x72.png'>
-  <link rel='apple-touch-icon' sizes='76x76' href='images/favicons/apple-touch-icon-76x76.png'>
-  <link rel='apple-touch-icon' sizes='114x114' href='images/favicons/apple-touch-icon-114x114.png'>
-  <link rel='apple-touch-icon' sizes='120x120' href='images/favicons/apple-touch-icon-120x120.png'>
-  <link rel='apple-touch-icon' sizes='144x144' href='images/favicons/apple-touch-icon-144x144.png'>
-  <link rel='apple-touch-icon' sizes='152x152' href='images/favicons/apple-touch-icon-152x152.png'>
-  <link rel='apple-touch-icon' sizes='180x180' href='images/favicons/apple-touch-icon-180x180.png'>
-  <link rel='icon' type='image/png' href='images/favicons/favicon-32x32.png' sizes='32x32'>
-  <link rel='icon' type='image/png' href='images/favicons/favicon-194x194.png' sizes='194x194'>
-  <link rel='icon' type='image/png' href='images/favicons/favicon-96x96.png' sizes='96x96'>
-  <link rel='icon' type='image/png' href='images/favicons/android-chrome-192x192.png' sizes='192x192'>
-  <link rel='icon' type='image/png' href='images/favicons/favicon-16x16.png' sizes='16x16'>
-  <link rel='manifest' href='images/favicons/manifest.json'>
-  <link rel='mask-icon' href='images/favicons/safari-pinned-tab.svg' color='#5bbad5'>
-  <meta name='apple-mobile-web-app-title' content='Anastasia Stowers'>
-  <meta name='application-name' content='Anastasia Stowers'>
-  <meta name='msapplication-TileColor' content='#da532c'>
-  <meta name='msapplication-TileImage' content='images/favicons/mstile-144x144.png'>
-  <meta name='theme-color' content='#ffffff'>
-
+  <link rel="icon" type="image/svg+xml" href="images/Icon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicons/apple-icon-180x180.png">
+  <link rel="manifest" href="images/favicons/manifest.json">
+  <meta name="theme-color" content="#FFD6D2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#3A2426" media="(prefers-color-scheme: dark)">
 </head>
 <body>
 
-  <!-- Primary Page Layout
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-  <div class='splash'>
-    <div class='splash-content'>
-      <h1 id='fittext1'>ANASTASIA STOWERS</h1>
-      <h3 id='fittext2'>web developer</h3>
-      <div class='email-icon'></div>
-      <a href='https://github.com/anastasiastowers' target='_blank'><i class='fa fa-github-square'></i></a>
+  <header class="hero">
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+      <svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12.3 2a10 10 0 1 0 9.7 12.4 8 8 0 0 1-9.7-12.4z"/></svg>
+      <svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM11 1h2v3h-2zm0 19h2v3h-2zM1 11h3v2H1zm19 0h3v2h-3zM4.22 5.64l1.42-1.42 2.12 2.12-1.42 1.42zm12.02 12.02 1.42-1.42 2.12 2.12-1.42 1.42zM4.22 18.36l2.12-2.12 1.42 1.42-2.12 2.12zM16.24 6.34l2.12-2.12 1.42 1.42-2.12 2.12z"/></svg>
+    </button>
+    <div class="wrap hero-inner">
+      <div class="avatar-wrap">
+        <img class="avatar" src="images/anastasia-cutout.webp" alt="Portrait of Anastasia Stowers" width="400" height="500">
+        <span class="avatar-status" tabindex="0" role="note" aria-label="Status: Ruby red by default, any color on request">
+          <span class="avatar-status-emoji" aria-hidden="true">🦎</span>
+          <span class="avatar-status-text">Ruby red by default, any color on request</span>
+        </span>
+        <p class="sr-only" role="status" aria-live="polite" id="chameleon-says"></p>
+      </div>
+      <div>
+        <h1>Anastasia Stowers</h1>
+        <p class="role">Senior Software Engineer</p>
+        <ul class="facts"><li>10+ years engineering</li><li>Remote from San Antonio, TX</li></ul>
+        <nav class="actions" aria-label="Contact">
+          <a class="btn primary" href="Resume.pdf" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zm0 2.5L17.5 8H14zM8 13h8v2H8zm0 4h8v2H8zm0-8h4v2H8z"/></svg>
+            Resume
+          </a>
+          <a class="btn js-email" href="#contact">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5z"/></svg>
+            Email
+          </a>
+          <a class="btn" href="https://github.com/anastasiastowers" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+            GitHub
+          </a>
+          <a class="btn" href="https://www.linkedin.com/in/anastasia-stowers-4b1b19455/" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.45 2H3.55A1.55 1.55 0 0 0 2 3.55v16.9C2 21.3 2.7 22 3.55 22h16.9c.85 0 1.55-.7 1.55-1.55V3.55C22 2.7 21.3 2 20.45 2zM8.07 19.04H5.1V9.5h2.97zM6.58 8.2a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44zm12.46 10.84h-2.96v-4.64c0-1.1-.02-2.53-1.54-2.53-1.55 0-1.78 1.2-1.78 2.45v4.72H9.8V9.5h2.84v1.3h.04a3.12 3.12 0 0 1 2.8-1.54c3 0 3.56 1.97 3.56 4.54z"/></svg>
+            LinkedIn
+          </a>
+        </nav>
+      </div>
     </div>
-  </div>
-  <div class='details'>
-    <div class='container'>
-      <img class='avatar' src='images/anastasia.jpg' />
-      <h4>Hi, I work from the San Antonio, Texas area as a web developer.</h4>
-      <p>I design and develop modern websites which follow responsive and user-centric principles without compromise. I absolutely love creating full-fledged digital brands for my clients with the results they need.</p>
-      <p>I'm passionate about learning new tools and about the latest and greatest in the tech community. I adamantly follow all field standards and strive to write clean, readable code no matter the situation.</p>
-    </div>
-  </div>
-  <div class='extras'>
-    <div class='container'>
-      <div class='row'>
-        <h5>I'm always excited to learn and adapt to any working environment, and have acquired these awesome skills:</h5>
-        <div class='skills row'>
-          <div class='three columns'>
-            <ul><h6><i class='fa fa-code'></i>Languages</h6>
-              <li>HTML - ERB - HAML</li>
-              <li>CSS - SASS - BEM</li>
-              <li>JS - jQuery - AJAX</li>
-              <li>Ruby</li>
-              <li>PHP</li>
-            </ul>
-            <ul><h6><i class='fa fa-terminal'></i>Development Tools</h6>
-              <li>Git - Github</li>
-              <li>Bash - Zsh - Fish</li>
-              <li>NPM - Bower - Yarn</li>
-            </ul>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <div class="wrap narrow reveal">
+        <h2>I think like a user, then build like an engineer.</h2>
+        <p class="lead">I started out designing user-centered websites, and I still start every feature by asking who it's for and what problem it solves. I like working close to product and design: shaping scope, questioning requirements that don't serve users, and sweating the details that make software feel trustworthy.</p>
+        <p>Today I build full-stack Ruby on Rails applications, from data models and integrations to AI-powered features and the interfaces people use every day. I work with AI agents as collaborators, not autocomplete: I steer the agent, question the output, and own every line that ships. I do my best work on remote teams that care about quality as much as user experience.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="work">
+      <div class="wrap narrow reveal">
+        <h2>Selected work</h2>
+        <p class="intro">A few highlights from my most recent role at Tropic, a procurement and spend-management platform.</p>
+        <div class="work">
+          <article class="work-item">
+            <p class="work-tag">AI · Trust</p>
+            <h3>AI you can check, not just believe</h3>
+            <p>AI could pull key terms out of contracts, but people couldn't tell which values to trust, so they checked everything by hand. I added confidence scores for each field, click-to-highlight the source text in the PDF (including scanned documents), and automatic cross-checks between documents. Now reviewers focus on the few fields that need them.</p>
+          </article>
+          <article class="work-item">
+            <p class="work-tag">AI · Agents</p>
+            <h3>Forms that fill themselves in</h3>
+            <p>Starting a procurement request meant working through long, branching forms. I built an LLM agent chat that guides people through their organization's own flows and fills in the request as they talk, including matching the right supplier. Lately I've been hardening an MCP server so outside AI tools can work with the platform safely.</p>
+          </article>
+          <article class="work-item">
+            <p class="work-tag">Integrations</p>
+            <h3>Meeting customers in the tools they already use</h3>
+            <p>Procurement work happens across Ironclad, Coupa, DocuSign and Google Drive. I built integrations with each, including per-user Google Drive connections and a screen where people manage their own integrations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skill icons: Font Awesome 4 by Dave Gandy, SIL OFL 1.1 -->
+    <section class="section" id="skills">
+      <div class="wrap narrow reveal">
+        <h2>Skills</h2>
+        <p class="intro">Ruby is home, but I'm happy in any stack. Here's what I've picked up along the way:</p>
+        <div class="skills">
+          <div class="skill-group">
+            <h3><span class="icon" aria-hidden="true"><svg viewBox="0 -1536 1792 1792"><path transform="scale(1,-1)" d="M216 367l603 -402v359l-334 223zM154 511l193 129l-193 129v-258zM973 -35l603 402l-269 180l-334 -223v-359zM896 458l272 182l-272 182l-272 -182zM485 733l334 223v359l-603 -402zM1445 640l193 -129v258zM1307 733l269 180l-603 402v-359zM1792 913v-546 q0 -41 -34 -64l-819 -546q-21 -13 -43 -13t-43 13l-819 546q-34 23 -34 64v546q0 41 34 64l819 546q21 13 43 13t43 -13l819 -546q34 -23 34 -64z"/></svg></span>Frameworks</h3>
+            <ul><li class="core">Ruby on Rails</li><li class="core">Hotwire</li><li>Turbo</li><li>Stimulus</li><li>ViewComponent</li><li>Sidekiq</li><li>Sinatra</li><li>React</li><li>Angular</li><li>Ionic</li></ul>
           </div>
-          <div class='three columns'>
-            <ul><h6><i class='fa fa-codepen'></i>Frameworks</h6>
-              <li>Ruby on Rails</li>
-              <li>Sinatra</li>
-              <li>React</li>
-              <li>Angular</li>
-              <li>Ionic</li>
-            </ul>
-            <ul><h6><i class='fa fa-database'></i>Data Storage</h6>
-              <li>Redis</li>
-              <li>SQL</li>
-              <li>ElasticSearch</li>
-            </ul>
+          <div class="skill-group">
+            <h3><span class="icon" aria-hidden="true"><svg viewBox="0 -1536 1920 1792"><path transform="scale(1,-1)" d="M617 137l-50 -50q-10 -10 -23 -10t-23 10l-466 466q-10 10 -10 23t10 23l466 466q10 10 23 10t23 -10l50 -50q10 -10 10 -23t-10 -23l-393 -393l393 -393q10 -10 10 -23t-10 -23zM1208 1204l-373 -1291q-4 -13 -15.5 -19.5t-23.5 -2.5l-62 17q-13 4 -19.5 15.5t-2.5 24.5 l373 1291q4 13 15.5 19.5t23.5 2.5l62 -17q13 -4 19.5 -15.5t2.5 -24.5zM1865 553l-466 -466q-10 -10 -23 -10t-23 10l-50 50q-10 10 -10 23t10 23l393 393l-393 393q-10 10 -10 23t10 23l50 50q10 10 23 10t23 -10l466 -466q10 -10 10 -23t-10 -23z"/></svg></span>Languages</h3>
+            <ul><li class="core"><span class="ruby">Ruby<svg class="ruby-gem" aria-hidden="true" viewBox="0 0 32 28"><polygon points="8,1 24,1 31,9 16,27 1,9" fill="#E0242B"/><polygon points="8,1 24,1 20,9 12,9" fill="#FF6B66"/><polygon points="1,9 12,9 16,27" fill="#B5141C"/><polygon points="31,9 20,9 16,27" fill="#C8191F"/><polygon points="12,9 20,9 16,27" fill="#F23A3F"/><polyline points="10,3 14,3" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg></span></li><li class="core">SQL</li><li class="core">JavaScript</li><li>jQuery</li><li>AJAX</li><li>HTML</li><li>ERB</li><li>HAML</li><li>CSS</li><li>SASS</li><li>BEM</li><li>PHP</li></ul>
           </div>
-          <div class='three columns'>
-            <ul><h6><i class='fa fa-graduation-cap'></i>Automated Testing</h6>
-              <li>Rspec + Factory Girl</li>
-              <li>Capybara Selenium</li>
-            </ul>
-            <ul><h6><i class='fa fa-pencil'></i>CMSs</h6>
-              <li>Wordpress</li>
-              <li>Pimcore</li>
-              <li>Contentful</li>
-	            <li>Shopify</li>
-            </ul>
-            <ul><h6 class='hey-look-an-easter-egg'><i class='fa fa-exchange'></i>Restful APIs</h6></ul>
+          <div class="skill-group">
+            <h3><span class="icon" aria-hidden="true"><svg viewBox="0 -1536 1536 1792"><path transform="scale(1,-1)" d="M768 768q237 0 443 43t325 127v-170q0 -69 -103 -128t-280 -93.5t-385 -34.5t-385 34.5t-280 93.5t-103 128v170q119 -84 325 -127t443 -43zM768 0q237 0 443 43t325 127v-170q0 -69 -103 -128t-280 -93.5t-385 -34.5t-385 34.5t-280 93.5t-103 128v170q119 -84 325 -127 t443 -43zM768 384q237 0 443 43t325 127v-170q0 -69 -103 -128t-280 -93.5t-385 -34.5t-385 34.5t-280 93.5t-103 128v170q119 -84 325 -127t443 -43zM768 1536q208 0 385 -34.5t280 -93.5t103 -128v-128q0 -69 -103 -128t-280 -93.5t-385 -34.5t-385 34.5t-280 93.5 t-103 128v128q0 69 103 128t280 93.5t385 34.5z"/></svg></span>Data Storage</h3>
+            <ul><li class="core">PostgreSQL</li><li>Redis</li><li>ElasticSearch</li></ul>
           </div>
-          <div class='three columns'>
-            <ul><h6><i class='fa fa-image'></i>Design</h6>
-              <li>Sketch - Wireframing</li>
-              <li>Responsive Design</li>
-              <li>X-browser support</li>
-              <li>UCD / UDD</li>
-            </ul>
-            <ul><h6><i class='fa fa-asterisk'></i>CSS Frameworks</h6>
-              <li>Foundation</li>
-              <li>Bootstrap</li>
-              <li>Skeleton</li>
-              <li>Bourbon</li>
-            </ul>
+          <div class="skill-group">
+            <h3><span class="icon" aria-hidden="true"><svg viewBox="0 -1536 2304 1792"><path transform="scale(1,-1)" d="M1774 700l18 -316q4 -69 -82 -128t-235 -93.5t-323 -34.5t-323 34.5t-235 93.5t-82 128l18 316l574 -181q22 -7 48 -7t48 7zM2304 1024q0 -23 -22 -31l-1120 -352q-4 -1 -10 -1t-10 1l-652 206q-43 -34 -71 -111.5t-34 -178.5q63 -36 63 -109q0 -69 -58 -107l58 -433 q2 -14 -8 -25q-9 -11 -24 -11h-192q-15 0 -24 11q-10 11 -8 25l58 433q-58 38 -58 107q0 73 65 111q11 207 98 330l-333 104q-22 8 -22 31t22 31l1120 352q4 1 10 1t10 -1l1120 -352q22 -8 22 -31z"/></svg></span>Automated Testing</h3>
+            <ul><li class="core">RSpec</li><li>FactoryBot</li><li>VCR</li><li>Capybara</li><li>Selenium</li><li>Jest</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3><span class="icon" aria-hidden="true"><svg viewBox="0 -1536 1664 1792"><path transform="scale(1,-1)" d="M1190 955l293 293l-107 107l-293 -293zM1637 1248q0 -27 -18 -45l-1286 -1286q-18 -18 -45 -18t-45 18l-198 198q-18 18 -18 45t18 45l1286 1286q18 18 45 18t45 -18l198 -198q18 -18 18 -45zM286 1438l98 -30l-98 -30l-30 -98l-30 98l-98 30l98 30l30 98zM636 1276 l196 -60l-196 -60l-60 -196l-60 196l-196 60l196 60l60 196zM1566 798l98 -30l-98 -30l-30 -98l-30 98l-98 30l98 30l30 98zM926 1438l98 -30l-98 -30l-30 -98l-30 98l-98 30l98 30l30 98z"/></svg></span>AI &amp; LLMs</h3>
+            <ul><li class="core">Agentic development</li><li class="core">Claude Code</li><li>OpenCode</li><li>T3 Code</li><li>MCP servers</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="hey-look-an-easter-egg"><span class="icon" aria-hidden="true"><svg viewBox="0 -1536 1792 1792"><path transform="scale(1,-1)" d="M1792 352v-192q0 -13 -9.5 -22.5t-22.5 -9.5h-1376v-192q0 -13 -9.5 -22.5t-22.5 -9.5q-12 0 -24 10l-319 320q-9 9 -9 22q0 14 9 23l320 320q9 9 23 9q13 0 22.5 -9.5t9.5 -22.5v-192h1376q13 0 22.5 -9.5t9.5 -22.5zM1792 896q0 -14 -9 -23l-320 -320q-9 -9 -23 -9 q-13 0 -22.5 9.5t-9.5 22.5v192h-1376q-13 0 -22.5 9.5t-9.5 22.5v192q0 13 9.5 22.5t22.5 9.5h1376v192q0 14 9 23t23 9q12 0 24 -10l319 -319q9 -9 9 -23z"/></svg></span>APIs &amp; Integrations</h3>
+            <ul><li class="core">RESTful APIs</li><li>OpenAPI</li><li>DocuSign</li><li>Google Drive</li><li>Ironclad</li><li>Coupa</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3><span class="icon" aria-hidden="true"><svg viewBox="0 -1536 1664 1792"><path transform="scale(1,-1)" d="M585 553l-466 -466q-10 -10 -23 -10t-23 10l-50 50q-10 10 -10 23t10 23l393 393l-393 393q-10 10 -10 23t10 23l50 50q10 10 23 10t23 -10l466 -466q10 -10 10 -23t-10 -23zM1664 96v-64q0 -14 -9 -23t-23 -9h-960q-14 0 -23 9t-9 23v64q0 14 9 23t23 9h960q14 0 23 -9 t9 -23z"/></svg></span>Development Tools</h3>
+            <ul><li class="core">Git</li><li class="core">GitHub</li><li>CircleCI</li><li>Sentry</li><li>Datadog</li><li>npm</li><li>Yarn</li><li>Bower</li><li>Bash</li><li>Zsh</li><li>Fish</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3><span class="icon" aria-hidden="true"><svg viewBox="0 -1536 1920 1792"><path transform="scale(1,-1)" d="M640 960q0 -80 -56 -136t-136 -56t-136 56t-56 136t56 136t136 56t136 -56t56 -136zM1664 576v-448h-1408v192l320 320l160 -160l512 512zM1760 1280h-1600q-13 0 -22.5 -9.5t-9.5 -22.5v-1216q0 -13 9.5 -22.5t22.5 -9.5h1600q13 0 22.5 9.5t9.5 22.5v1216 q0 13 -9.5 22.5t-22.5 9.5zM1920 1248v-1216q0 -66 -47 -113t-113 -47h-1600q-66 0 -113 47t-47 113v1216q0 66 47 113t113 47h1600q66 0 113 -47t47 -113z"/></svg></span>Design &amp; CSS</h3>
+            <ul><li class="core">Tailwind CSS</li><li>Bootstrap</li><li>Foundation</li><li>Bourbon</li><li>Skeleton</li><li>Responsive design</li><li>X-browser support</li><li>UCD / UDD</li><li>Wireframing</li><li>Sketch</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3><span class="icon" aria-hidden="true"><svg viewBox="0 -1536 1536 1792"><path transform="scale(1,-1)" d="M363 0l91 91l-235 235l-91 -91v-107h128v-128h107zM886 928q0 22 -22 22q-10 0 -17 -7l-542 -542q-7 -7 -7 -17q0 -22 22 -22q10 0 17 7l542 542q7 7 7 17zM832 1120l416 -416l-832 -832h-416v416zM1515 1024q0 -53 -37 -90l-166 -166l-416 416l166 165q36 38 90 38 q53 0 91 -38l235 -234q37 -39 37 -91z"/></svg></span>CMS</h3>
+            <ul><li>Contentful</li><li>WordPress</li><li>Shopify</li><li>Pimcore</li></ul>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-  <div class='contact'>
-    <div class='container'>
-      <div class='row'>
-        <h5 class='resume'>Be sure to check out my <a href='Resume.pdf'>resume</a> and send me an <span class='email'></span>.</h5>
-        <p class='preferred-environment'>My preferred environment: OSX, Fish, RBENV, RubyMine, Ruby on Rails, Rspec, HAML, Bourbon</p>
-      </div>
-    </div>
-  </div>
+    </section>
+  </main>
 
-<!-- End Document
-  –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  <footer class="section contact" id="contact">
+    <div class="wrap narrow">
+      <img class="mark" src="images/Icon.svg" alt="" width="72" height="72">
+      <h2>Let's talk</h2>
+      <p>Be sure to check out my <a href="Resume.pdf" target="_blank" rel="noopener">resume</a> and send me an <span class="email-link">email</span>.</p>
+      <noscript><p class="small">My email address is added with JavaScript to keep it away from spam bots. You can also reach me on <a href="https://www.linkedin.com/in/anastasia-stowers-4b1b19455/" target="_blank" rel="noopener">LinkedIn</a>.</p></noscript>
+      <p class="small">My preferred environment: macOS, Ruby on Rails, Hotwire, Tailwind CSS, RSpec, T3 Code</p>
+    </div>
+  </footer>
+
+  <script src="js/email.js"></script>
+  <script src="js/site.js"></script>
 </body>
-
-  <script src='https://code.jquery.com/jquery-3.6.0.min.js' integrity='sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=' crossorigin='anonymous'></script>
-  <script src='js/jquery.fittext.js'></script>
-  <script src='js/fittext.js'></script>
-  <script src='js/email.js'></script>
-
 </html>
