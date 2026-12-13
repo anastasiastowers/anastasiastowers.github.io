@@ -1,3 +1,5 @@
+// Small enhancements for anastasia.stowers.info: scroll fade-ins and the theme toggle
+
 // Fade sections up as they scroll into view
 (function () {
   // The 'js' class (which hides .reveal until it scrolls in) is set by the script in <head>
